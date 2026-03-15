@@ -1,0 +1,24 @@
+.identifier{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+#box{
+    display: block;
+    gap: 20px;
+}
+.container{
+    display:block;
+    gap: 10px;
+    background-color: aqua;
+}
+
+#head{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
